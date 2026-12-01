@@ -1,0 +1,10 @@
+{
+  "name": "StealRoblox.UI",
+  "rootNamespace": "StealRoblox.UI",
+  "references": [
+    "StealRoblox.Movement",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "autoReferenced": true
+}
