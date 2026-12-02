@@ -13,12 +13,25 @@ namespace StealRoblox.Movement
 
         private bool pointerBeforeModal;
         private int skipLookFrames;
-        public bool ModalOpen { get; private set; }
+        private bool dialogOpen;
+        private bool textEntryOpen;
+        public bool ModalOpen => dialogOpen || textEntryOpen;
+
+        public void SetTextEntryOpen(bool open)
+        {
+            textEntryOpen = open;
+            Move = LookDelta = Vector2.zero;
+            Sprint = false;
+            launchRequested = false;
+            ClearBufferedJump();
+            skipLookFrames = 1;
+            ApplyCursor();
+        }
 
         public void SetModalOpen(bool open)
         {
-            if (ModalOpen == open) return;
-            ModalOpen = open;
+            if (dialogOpen == open) return;
+            dialogOpen = open;
             if (open) { pointerBeforeModal = PointerCaptured; PointerCaptured = false; }
             else { PointerCaptured = pointerBeforeModal; skipLookFrames = 1; }
             Move = LookDelta = Vector2.zero; Sprint = false;
@@ -102,7 +115,8 @@ namespace StealRoblox.Movement
 
         private void OnDisable()
         {
-            ModalOpen = false;
+            dialogOpen = false;
+            textEntryOpen = false;
             launchRequested = false;
             Move = Vector2.zero;
             LookDelta = Vector2.zero;

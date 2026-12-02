@@ -2253,8 +2253,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 37984753}
-  - component: {fileID: 37984755}
-  - component: {fileID: 37984754}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -2279,41 +2277,6 @@ Transform:
   - {fileID: 141437673}
   m_Father: {fileID: 841289376}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &37984754
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 37984752}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 11400000, guid: 4dca0433bdd2c5948a5728f44e618574, type: 2}
-  trailItem: {fileID: 0}
---- !u!65 &37984755
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 37984752}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1 &43420614
 GameObject:
   m_ObjectHideFlags: 0
@@ -10507,7 +10470,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1865138156}
   m_Father: {fileID: 37984753}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &141437674
@@ -10714,6 +10678,89 @@ Transform:
   - {fileID: 444815472}
   m_Father: {fileID: 274521637}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &148758465
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 148758466}
+  - component: {fileID: 148758469}
+  - component: {fileID: 148758468}
+  - component: {fileID: 148758467}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &148758466
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 148758465}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1427356031}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &148758467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 148758465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 1427356033}
+  triggerHeight: 1.8
+--- !u!114 &148758468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 148758465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 0}
+  trailItem: {fileID: 11400000, guid: 352deadb660087c4985370d50a8c3672, type: 2}
+--- !u!65 &148758469
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 148758465}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &149478046
 GameObject:
   m_ObjectHideFlags: 0
@@ -12976,7 +13023,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1351712418}
   m_Father: {fileID: 1310340441}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &194175385
@@ -15355,8 +15403,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 244228782}
-  - component: {fileID: 244228784}
-  - component: {fileID: 244228783}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -15381,41 +15427,6 @@ Transform:
   - {fileID: 1760708159}
   m_Father: {fileID: 895576299}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &244228783
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 244228781}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 11400000, guid: 6cc977b9b7242774687c746997572899, type: 2}
-  trailItem: {fileID: 0}
---- !u!65 &244228784
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 244228781}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1001 &245426722
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46153,6 +46164,89 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7616054585303286908, guid: 60174301a807b544394797e0de4a1d24, type: 3}
   m_PrefabInstance: {fileID: 389034875}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &390865135
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 390865136}
+  - component: {fileID: 390865139}
+  - component: {fileID: 390865138}
+  - component: {fileID: 390865137}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &390865136
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 390865135}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1078322730}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &390865137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 390865135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 1078322732}
+  triggerHeight: 1.8
+--- !u!114 &390865138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 390865135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 0}
+  trailItem: {fileID: 11400000, guid: 500ed7aa9496dbd48b512a1cb2e697ea, type: 2}
+--- !u!65 &390865139
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 390865135}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &391537121
 GameObject:
   m_ObjectHideFlags: 0
@@ -57043,6 +57137,89 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5327034631692110520, guid: 53943da9b96cfcb4aa74bd6d1e4d327d, type: 3}
   m_PrefabInstance: {fileID: 417591890}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &420055660
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 420055661}
+  - component: {fileID: 420055664}
+  - component: {fileID: 420055663}
+  - component: {fileID: 420055662}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &420055661
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420055660}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 750226739}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &420055662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420055660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 750226741}
+  triggerHeight: 1.8
+--- !u!114 &420055663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420055660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 11400000, guid: 4f0c13d03dff66c42ac925a133d5d319, type: 2}
+  trailItem: {fileID: 0}
+--- !u!65 &420055664
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420055660}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &420207536
 GameObject:
   m_ObjectHideFlags: 0
@@ -83906,6 +84083,9 @@ MonoBehaviour:
   castle: {fileID: 254634894}
   targetField: {fileID: 646604382}
   halfWidth: 21.333334
+  airCurrencyRarity1: 1
+  airCurrencyRarity2: 2
+  airCurrencyRarity3: 3
 --- !u!1001 &610703732
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -94901,6 +95081,89 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &640448979
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 640448980}
+  - component: {fileID: 640448983}
+  - component: {fileID: 640448982}
+  - component: {fileID: 640448981}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &640448980
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640448979}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2147205333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &640448981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640448979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 2147205335}
+  triggerHeight: 1.8
+--- !u!114 &640448982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640448979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 11400000, guid: 75eac40fd4e1f474d8aad60644c8cbe1, type: 2}
+  trailItem: {fileID: 0}
+--- !u!65 &640448983
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640448979}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &644753381
 GameObject:
   m_ObjectHideFlags: 0
@@ -133113,7 +133376,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 420055661}
   m_Father: {fileID: 1468985137}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &750226740
@@ -141012,8 +141276,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 802501974}
-  - component: {fileID: 802501976}
-  - component: {fileID: 802501975}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -141038,41 +141300,6 @@ Transform:
   - {fileID: 2147205333}
   m_Father: {fileID: 233505507}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &802501975
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 802501973}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 11400000, guid: 75eac40fd4e1f474d8aad60644c8cbe1, type: 2}
-  trailItem: {fileID: 0}
---- !u!65 &802501976
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 802501973}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1 &803498503
 GameObject:
   m_ObjectHideFlags: 0
@@ -153695,6 +153922,89 @@ Transform:
   - {fileID: 308670426}
   m_Father: {fileID: 1486805180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &888241814
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 888241815}
+  - component: {fileID: 888241818}
+  - component: {fileID: 888241817}
+  - component: {fileID: 888241816}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &888241815
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 888241814}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2110109069}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &888241816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 888241814}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 2110109071}
+  triggerHeight: 1.8
+--- !u!114 &888241817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 888241814}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 0}
+  trailItem: {fileID: 11400000, guid: 6fa2cf59e44d0b64fb89e894336bb17e, type: 2}
+--- !u!65 &888241818
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 888241814}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &888764863
 GameObject:
   m_ObjectHideFlags: 0
@@ -154526,8 +154836,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 910127339}
-  - component: {fileID: 910127341}
-  - component: {fileID: 910127340}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -154552,41 +154860,6 @@ Transform:
   - {fileID: 1499584984}
   m_Father: {fileID: 751692351}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &910127340
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 910127338}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 0}
-  trailItem: {fileID: 11400000, guid: 127eea5724d178240be686caa206219d, type: 2}
---- !u!65 &910127341
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 910127338}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1 &911137086
 GameObject:
   m_ObjectHideFlags: 0
@@ -160255,8 +160528,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 932920316}
-  - component: {fileID: 932920318}
-  - component: {fileID: 932920317}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -160281,41 +160552,6 @@ Transform:
   - {fileID: 1427356031}
   m_Father: {fileID: 1674953290}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &932920317
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 932920315}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 0}
-  trailItem: {fileID: 11400000, guid: 352deadb660087c4985370d50a8c3672, type: 2}
---- !u!65 &932920318
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 932920315}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1 &933250315
 GameObject:
   m_ObjectHideFlags: 0
@@ -182769,8 +183005,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1007260921}
-  - component: {fileID: 1007260923}
-  - component: {fileID: 1007260922}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -182795,41 +183029,6 @@ Transform:
   - {fileID: 1570339173}
   m_Father: {fileID: 1233924853}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1007260922
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1007260920}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 0}
-  trailItem: {fileID: 11400000, guid: 15427a73d7c995c4ba5aff3ad290cc92, type: 2}
---- !u!65 &1007260923
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1007260920}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1 &1007407552
 GameObject:
   m_ObjectHideFlags: 0
@@ -189278,6 +189477,9 @@ MonoBehaviour:
   castle: {fileID: 1326618144}
   targetField: {fileID: 1354183142}
   halfWidth: 35.555557
+  airCurrencyRarity1: 0
+  airCurrencyRarity2: 0
+  airCurrencyRarity3: 0
 --- !u!1 &1045817618
 GameObject:
   m_ObjectHideFlags: 0
@@ -200246,7 +200448,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 390865136}
   m_Father: {fileID: 1594377961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &1078322731
@@ -212116,8 +212319,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1120641609}
-  - component: {fileID: 1120641611}
-  - component: {fileID: 1120641610}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -212142,41 +212343,6 @@ Transform:
   - {fileID: 2110109069}
   m_Father: {fileID: 20726747}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1120641610
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1120641608}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 0}
-  trailItem: {fileID: 11400000, guid: 6fa2cf59e44d0b64fb89e894336bb17e, type: 2}
---- !u!65 &1120641611
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1120641608}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1 &1124213743
 GameObject:
   m_ObjectHideFlags: 0
@@ -248633,8 +248799,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1310340441}
-  - component: {fileID: 1310340443}
-  - component: {fileID: 1310340442}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -248659,41 +248823,6 @@ Transform:
   - {fileID: 194175384}
   m_Father: {fileID: 398556606}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1310340442
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1310340440}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 11400000, guid: 85b259572fe6efc4ca105ee2de051aca, type: 2}
-  trailItem: {fileID: 0}
---- !u!65 &1310340443
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1310340440}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1001 &1310674039
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -250626,6 +250755,89 @@ Transform:
   - {fileID: 1366058844}
   m_Father: {fileID: 274521637}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1351712417
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1351712418}
+  - component: {fileID: 1351712421}
+  - component: {fileID: 1351712420}
+  - component: {fileID: 1351712419}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1351712418
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351712417}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 194175384}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1351712419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351712417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 194175386}
+  triggerHeight: 1.8
+--- !u!114 &1351712420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351712417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 11400000, guid: 85b259572fe6efc4ca105ee2de051aca, type: 2}
+  trailItem: {fileID: 0}
+--- !u!65 &1351712421
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351712417}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1352714285
 GameObject:
   m_ObjectHideFlags: 0
@@ -251866,6 +252078,172 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8056055388396574214, guid: 3d3c06c793a4ab144af5049b336b078d, type: 3}
   m_PrefabInstance: {fileID: 1377285716}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1379175454
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1379175455}
+  - component: {fileID: 1379175458}
+  - component: {fileID: 1379175457}
+  - component: {fileID: 1379175456}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1379175455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1379175454}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1570339173}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1379175456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1379175454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 1570339175}
+  triggerHeight: 1.8
+--- !u!114 &1379175457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1379175454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 0}
+  trailItem: {fileID: 11400000, guid: 15427a73d7c995c4ba5aff3ad290cc92, type: 2}
+--- !u!65 &1379175458
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1379175454}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &1383383816
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1383383817}
+  - component: {fileID: 1383383820}
+  - component: {fileID: 1383383819}
+  - component: {fileID: 1383383818}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1383383817
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383383816}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1499584984}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1383383818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383383816}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 1499584986}
+  triggerHeight: 1.8
+--- !u!114 &1383383819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383383816}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 0}
+  trailItem: {fileID: 11400000, guid: 127eea5724d178240be686caa206219d, type: 2}
+--- !u!65 &1383383820
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383383816}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1383450299
 GameObject:
   m_ObjectHideFlags: 0
@@ -252925,6 +253303,9 @@ MonoBehaviour:
   castle: {fileID: 1792459885}
   targetField: {fileID: 796751324}
   halfWidth: 42.666668
+  airCurrencyRarity1: 0
+  airCurrencyRarity2: 0
+  airCurrencyRarity3: 0
 --- !u!1001 &1422535654
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -253192,7 +253573,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 148758466}
   m_Father: {fileID: 932920316}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &1427356032
@@ -255161,8 +255543,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1468985137}
-  - component: {fileID: 1468985139}
-  - component: {fileID: 1468985138}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -255187,41 +255567,6 @@ Transform:
   - {fileID: 750226739}
   m_Father: {fileID: 1210439526}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1468985138
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1468985136}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 11400000, guid: 4f0c13d03dff66c42ac925a133d5d319, type: 2}
-  trailItem: {fileID: 0}
---- !u!65 &1468985139
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1468985136}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1001 &1469429859
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -271732,7 +272077,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1383383817}
   m_Father: {fileID: 910127339}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &1499584985
@@ -288217,6 +288563,89 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1543593606}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1546558079
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1546558080}
+  - component: {fileID: 1546558083}
+  - component: {fileID: 1546558082}
+  - component: {fileID: 1546558081}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1546558080
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546558079}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1760708159}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1546558081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546558079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 1760708161}
+  triggerHeight: 1.8
+--- !u!114 &1546558082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546558079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 11400000, guid: 6cc977b9b7242774687c746997572899, type: 2}
+  trailItem: {fileID: 0}
+--- !u!65 &1546558083
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546558079}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1548628254
 GameObject:
   m_ObjectHideFlags: 0
@@ -303959,7 +304388,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1379175455}
   m_Father: {fileID: 1007260921}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &1570339174
@@ -304935,8 +305365,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1594377961}
-  - component: {fileID: 1594377963}
-  - component: {fileID: 1594377962}
   m_Layer: 0
   m_Name: PurchasePad
   m_TagString: Untagged
@@ -304961,41 +305389,6 @@ Transform:
   - {fileID: 1078322730}
   m_Father: {fileID: 1934365233}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1594377962
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594377960}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
-  item: {fileID: 0}
-  trailItem: {fileID: 11400000, guid: 500ed7aa9496dbd48b512a1cb2e697ea, type: 2}
---- !u!65 &1594377963
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594377960}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6, y: 1.8, z: 3.6}
-  m_Center: {x: 0, y: 1.15, z: 0}
 --- !u!1001 &1596828800
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -345443,7 +345836,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1546558080}
   m_Father: {fileID: 244228782}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &1760708160
@@ -363101,6 +363495,89 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1865076813}
   m_Mesh: {fileID: 7312137187759268084, guid: 6a97667e69f3375449e035d0a86df699, type: 3}
+--- !u!1 &1865138155
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1865138156}
+  - component: {fileID: 1865138159}
+  - component: {fileID: 1865138158}
+  - component: {fileID: 1865138157}
+  m_Layer: 0
+  m_Name: PurchaseTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1865138156
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865138155}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.928571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 141437673}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1865138157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865138155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282356b5c37eb924a934a5d3e568629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPadArea
+  padSurface: {fileID: 141437675}
+  triggerHeight: 1.8
+--- !u!114 &1865138158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865138155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57cf0fb3aa3ac744bc973de7a891fa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: StealRoblox.Movement::StealRoblox.Movement.LocalShopPad
+  item: {fileID: 11400000, guid: 4dca0433bdd2c5948a5728f44e618574, type: 2}
+  trailItem: {fileID: 0}
+--- !u!65 &1865138159
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865138155}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 12.857142, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1866736372
 GameObject:
   m_ObjectHideFlags: 0
@@ -398458,6 +398935,9 @@ MonoBehaviour:
   castle: {fileID: 466317233}
   targetField: {fileID: 1457214912}
   halfWidth: 28.444445
+  airCurrencyRarity1: 0
+  airCurrencyRarity2: 0
+  airCurrencyRarity3: 0
 --- !u!1 &2037314517
 GameObject:
   m_ObjectHideFlags: 0
@@ -426177,7 +426657,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 888241815}
   m_Father: {fileID: 1120641609}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &2110109070
@@ -432054,7 +432535,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.21, z: -14.34}
   m_LocalScale: {x: 4, y: 0.14, z: 4}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 640448980}
   m_Father: {fileID: 802501974}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &2147205334
@@ -432260,6 +432742,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: FlightProgressHUD
       objectReference: {fileID: 0}
+    - target: {fileID: 1884507974112104536, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 184
+      objectReference: {fileID: 0}
+    - target: {fileID: 1884507974112104536, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2841303765282182035, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 3452433593285358760, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 184
+      objectReference: {fileID: 0}
+    - target: {fileID: 3452433593285358760, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3540626900565259408, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4284933887
+      objectReference: {fileID: 0}
+    - target: {fileID: 3540626900565259408, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 3573134697776458125, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 69
+      objectReference: {fileID: 0}
+    - target: {fileID: 3977583161693301112, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 192
+      objectReference: {fileID: 0}
+    - target: {fileID: 3977583161693301112, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4465092850013843096, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
       propertyPath: flight
       value: 
@@ -432268,6 +432790,14 @@ PrefabInstance:
       propertyPath: progress
       value: 
       objectReference: {fileID: 1367909512}
+    - target: {fileID: 4465092850013843096, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: gainStartScale
+      value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465092850013843096, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: gainHoldDuration
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 4724733030282261195, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4284931839
@@ -432279,6 +432809,10 @@ PrefabInstance:
     - target: {fileID: 5384439975727932358, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 6506517270590698124, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 6891184480590979620, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
       propertyPath: m_Pivot.x
@@ -432368,9 +432902,25 @@ PrefabInstance:
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
       objectReference: {fileID: 0}
+    - target: {fileID: 7562651595973662442, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 8730778893123236380, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018374174839236971, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115153585471321776, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 130
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115153585471321776, guid: bc5931399c52fc24f97497dfc6573615, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -23
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -33,7 +33,15 @@ namespace StealRoblox.Movement
         public float RouteFraction => routeFraction;
         public bool IsAvailable { get; private set; } = true;
         public int BaseExperience => kind == FlightTargetKind.Air ? 25 * rarity : 100 * rarity;
-        public int CurrencyReward => kind == FlightTargetKind.Air ? 0 : GroundCurrency[rarity - 1];
+        public int CurrencyReward
+        {
+            get
+            {
+                if (kind == FlightTargetKind.Ground) return GroundCurrency[rarity - 1];
+                var stage = GetComponentInParent<LocalStage>();
+                return stage != null ? stage.GetAirTargetCurrency(rarity) : 0;
+            }
+        }
         public float RespawnSeconds => kind == FlightTargetKind.Air ? 0f : respawnSeconds;
         public float RespawnAt => respawnAt;
         public Color RarityColor => rarity == 1 ? new Color(0.3f, 1f, 0.4f)

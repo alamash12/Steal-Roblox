@@ -50,6 +50,7 @@ namespace StealRoblox.Movement
         private float startedAt;
         private float returnAt;
         private float speedMultiplier = 1f;
+        private float customFlightSpeed = -1f;
         private bool savedGravity;
         private float savedDamping;
         private CollisionDetectionMode savedCollisionMode;
@@ -66,8 +67,19 @@ namespace StealRoblox.Movement
         public bool IsFlying => State == CannonFlightState.Flying;
         public bool ControlsBody => State != CannonFlightState.Grounded;
         public Vector3 FlightDirection { get; private set; }
-        public float CurrentFlightSpeed => baseFlightSpeed * progress.SpeedFactor * (State == CannonFlightState.Flying || State == CannonFlightState.Returning
+        public float MaximumFlightSpeed => (baseFlightSpeed + progress.SpeedBonus) * (State == CannonFlightState.Flying || State == CannonFlightState.Returning
             ? speedMultiplier : (trailInventory != null ? trailInventory.SpeedMultiplier : 1f));
+        public float CurrentFlightSpeed => UsesMaximumSpeed ? MaximumFlightSpeed : Mathf.Min(customFlightSpeed, MaximumFlightSpeed);
+        public bool UsesMaximumSpeed => customFlightSpeed < 0f;
+
+        public bool TrySetCustomSpeed(float speed)
+        {
+            if (speed < 1f || float.IsNaN(speed) || float.IsInfinity(speed)) return false;
+            customFlightSpeed = Mathf.Min(speed, MaximumFlightSpeed);
+            return true;
+        }
+
+        public void UseMaximumSpeed() => customFlightSpeed = -1f;
         public float MaxFlightDuration => flightDuration;
         public float RemainingTime => IsFlying ? Mathf.Max(0f, flightDuration - (Time.fixedTime - startedAt)) : 0f;
         public FlightEndReason LastEndReason { get; private set; }
